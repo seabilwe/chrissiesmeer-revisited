@@ -29,6 +29,11 @@ PHOTOS = [("Pan 1(a).jpeg", "Lake Chrissie on the morning of the field day, 16 A
           ("Pan 7(e).jpeg", "A shallow pan spilling into the grassland after a wet summer."),
           ("Pan a(4).jpeg", "Sedges standing in a pan. Under them, water the water index cannot see.")]
 
+LAB = [("WP_20180530_09_43_38_Pro.jpg", "Sample bottles in the Wits lab, labelled in the field: Lake Chrissie, Pan 4, and \u201cTwee surface\u201d from Tweelingspan."),
+       ("WP_20180530_09_41_38_Pro.jpg", "Filter papers after the samples went through. Same method, very different pans."),
+       ("WP_20180530_09_42_52_Pro.jpg", "Pan 4 and Pan 7 side by side: one clear, one the colour of strong tea."),
+       ("WP_20180529_10_51_19_Pro.jpg", "A note to the rest of the lab.")]
+
 
 def to_mercator(arr, transform, crs, resampling=Resampling.nearest, max_px=1400):
     h, w = arr.shape
@@ -148,6 +153,13 @@ def main():
         im.thumbnail((1200, 1200))
         im.save(os.path.join(OUT, "photos", f"field_{i + 1}.jpg"), quality=78, optimize=True, progressive=True)
 
+    for i, (fn, cap) in enumerate(LAB):
+        im = ImageOps.exif_transpose(Image.open(os.path.join(A.HON, "lab_photos", fn))).convert("RGB")
+        if im.height > im.width:   # the dishes were shot from above with the labels sideways
+            im = im.rotate(90, expand=True)
+        im.thumbnail((1200, 1200))
+        im.save(os.path.join(OUT, "photos", f"lab_{i + 1}.jpg"), quality=78, optimize=True, progressive=True)
+
     # numbers and series for the story
     bounds = {
         "district": [float(v) for v in pe.to_crs(4326).total_bounds],
@@ -167,6 +179,7 @@ def main():
         "layers": layers,
         "bounds": bounds,
         "photos": [{"src": f"photos/field_{i + 1}.jpg", "caption": c} for i, (_, c) in enumerate(PHOTOS)],
+        "lab_photos": [{"src": f"photos/lab_{i + 1}.jpg", "caption": c} for i, (_, c) in enumerate(LAB)],
         "honours_dates": HON_DATES,
         "water_years": [{"year": int(y), "water": round(float(v), 2)} for y, v in summary["water"]["by_year_km2"].items()],
         "rain_years": [{"year": int(y), "rain": float(v)} for y, v in summary["rain_hy_mm"].items() if int(y) >= 1990],
