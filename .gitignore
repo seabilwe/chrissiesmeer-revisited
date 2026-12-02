@@ -1,0 +1,17 @@
+data/raw/global_mining_polygons_v2.gpkg
+data/raw/gppd.zip
+data/inputs/
+data/honours/Chrissies_Shapefiles
+data/honours/Chrissies_Tables
+data/honours/Chrissies_Raster
+data/honours/photos
+data/tmp/
+data/*.log
+data/*.zip
+web/overlays/
+web/photos/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/sapad_chrissiesmeer_pe.geojson
+web/protected_environment.geojson

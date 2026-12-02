@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below and keep the licence notice."
+type: software
+title: "Chrissiesmeer revisited: the pans of the Mpumalanga Lake District, then and now"
+abstract: "Revisits a 2018 honours study of depressional wetlands (pans) around Chrissiesmeer, Mpumalanga, with 35 years of Landsat water observations, mining footprints and field readings."
+authors:
+  - family-names: Tilodi
+    given-names: "Seabilwe P. L."
+version: "0.1.0"
+date-released: "2026-12-02"
+license: MIT
+repository-code: "https://github.com/seabilwe/chrissiesmeer-revisited"
+keywords: [wetlands, pans, Landsat, water observations, mining, Mpumalanga, South Africa]
