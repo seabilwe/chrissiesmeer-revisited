@@ -10,7 +10,7 @@ The story map is at https://seabilwe.github.io/model-chrissiesmeer.html.
 * **2016 was a dry year.** Only 31 of 92 pans held water for most of 2016, the fewest since the mid-1990s; 74 did in 2018 and 85 in 2023, the wettest year since 1990.
 * **92 pans, not 49.** 15 permanent, 51 seasonal and 26 temporary. Most pans are seasonal, as the report concluded, but the permanent ones hold 68% of the pan area.
 * **Mines are close.** Within 20 km of the Chrissiesmeer Protected Environment, 58 mine sites cover 70 km² (2019 outlines). About 6 km² of that ground had been opened by 1999 and 44 km² by 2023. 12 pans are within 10 km of a mine.
-* **Field readings, corrected.** The 16 April 2018 conductivity values were recorded as mS/cm; they are µS/cm (about 100 to 4 000).
+* **Field readings, corrected.** The 15–16 April 2018 conductivity values were recorded as mS/cm; they are µS/cm (about 100 to 4 000).
 
 ## Method
 
@@ -51,6 +51,6 @@ The original study: Tilodi, S.P.L. (2018). *Classification of depressional wetla
 
 ## Data and credits
 
-Digital Earth Africa (WOfS, fractional cover, Sentinel-2 GeoMAD) from USGS/NASA Landsat and ESA Copernicus Sentinel-2; Maus et al. (2022), *Scientific Data* 9, 433, mining polygons v2 (PANGAEA); WRI Global Power Plant Database v1.3; TerraClimate (Abatzoglou et al. 2018); DFFE South African Protected Areas Database 2026 Q2; NFEPA wetlands (Nel et al. 2011). Sediment results quoted in the story: Curtis et al. (2024), *Science of the Total Environment* 938, 173493. Field photos and readings: Seabilwe Tilodi, 16 April 2018.
+Digital Earth Africa (WOfS, fractional cover, Sentinel-2 GeoMAD) from USGS/NASA Landsat and ESA Copernicus Sentinel-2; Maus et al. (2022), *Scientific Data* 9, 433, mining polygons v2 (PANGAEA); WRI Global Power Plant Database v1.3; TerraClimate (Abatzoglou et al. 2018); DFFE South African Protected Areas Database 2026 Q2; NFEPA wetlands (Nel et al. 2011). Sediment results quoted in the story: Curtis et al. (2024), *Science of the Total Environment* 938, 173493. Field and lab photos and readings: Seabilwe Tilodi, April and May 2018.
 
 A personal project, not affiliated with or endorsed by any organisation whose data are used. Code licence: MIT.

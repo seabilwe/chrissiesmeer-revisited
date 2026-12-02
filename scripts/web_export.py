@@ -22,7 +22,7 @@ HON_DATES = ["2016-01-31", "2016-03-03", "2016-04-20", "2016-05-06", "2016-05-22
              "2016-08-10", "2016-08-26", "2016-09-11", "2016-09-27", "2016-10-29", "2016-11-30"]
 HON_FILES = ["Jan", "Mar", "Apr", "May_06", "May_22", "Jun", "Jul", "Aug_10", "Aug_26", "Sep_11", "Sep_27", "Oct", "Nov"]
 NAMES = {"Pan_01": "Lake Chrissie", "Pan_04": "Hendrik Beukes Pan", "Pan_05": "Tweelingspan (east)", "Pan_06": "Tweelingspan (west)"}
-PHOTOS = [("Pan 1(a).jpeg", "Lake Chrissie on the morning of the field day, 16 April 2018."),
+PHOTOS = [("Pan 1(a).jpeg", "Lake Chrissie during the April 2018 field trip."),
           ("Pan 1(c).jpeg", "The YSI probe on the shore of Lake Chrissie, reading temperature, pH and conductivity."),
           ("Pan 4(e).jpeg", "Pink-tinged sand and boot prints at one of the saltier pans."),
           ("Pan 2(a).jpeg", "Grass growing in shallow water: hard for a satellite to call water or land."),

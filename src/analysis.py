@@ -189,7 +189,7 @@ def mines_opened(mines, pe, km=20, bare=40):
 
 
 def field(pans, lab, prof, yr, regime):
-    """The 16 April 2018 readings. Names follow the honours maps; conductivity was recorded as mS/cm
+    """The 15-16 April 2018 readings. Names follow the honours maps; conductivity was recorded as mS/cm
     but the values (100-4000) are microsiemens per cm."""
     f = pd.DataFrame({
         "pan": ["Pan_01", "Pan_02", "Pan_03", "Pan_04", "Pan_05", "Pan_06", "Pan_07", "Pan_08"],
